@@ -1,0 +1,14 @@
+Age,Gender,active_symptom,class
+42,Male,Alopecia,Negative
+43,Male,Alopecia,Negative
+43,Male,Irritability,Negative
+37,Male,Itching,Negative
+28,Male,sudden weight loss,Negative
+34,Female,sudden weight loss,Negative
+29,Male,weakness,Negative
+30,Male,weakness,Negative
+32,Male,weakness,Negative
+35,Male,weakness,Negative
+65,Female,Genital thrush,Positive
+38,Female,Obesity,Positive
+33,Male,Polydipsia,Positive

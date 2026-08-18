@@ -1,0 +1,16 @@
+{
+  "total_rows": 520,
+  "unique_rows": 251,
+  "duplicate_rows": 269,
+  "feature_count": 16,
+  "symptom_feature_count": 14,
+  "missing_values": 0,
+  "class_distribution": {
+    "Positive": 320,
+    "Negative": 200
+  },
+  "unique_class_distribution": {
+    "Positive": 173,
+    "Negative": 78
+  }
+}
