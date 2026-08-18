@@ -1,0 +1,37 @@
+{
+  "model": "RandomForestClassifier",
+  "n_estimators": 150,
+  "feature_count": 16,
+  "feature_order": [
+    "Age",
+    "Gender",
+    "Polyuria",
+    "Polydipsia",
+    "sudden weight loss",
+    "weakness",
+    "Polyphagia",
+    "Genital thrush",
+    "visual blurring",
+    "Itching",
+    "Irritability",
+    "delayed healing",
+    "partial paresis",
+    "muscle stiffness",
+    "Alopecia",
+    "Obesity"
+  ],
+  "encoding": {
+    "Gender": {
+      "Female": 0,
+      "Male": 1
+    },
+    "Binary symptoms": {
+      "No": 0,
+      "Yes": 1
+    }
+  },
+  "target": {
+    "Negative": 0,
+    "Positive": 1
+  }
+}
